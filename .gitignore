@@ -1,0 +1,28 @@
+# Built application files & build outputs
+*.apk
+*.ap_
+*.aab
+build/
+dist/
+
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+
+# Local configuration & secrets (API keys, SDK path)
+local.properties
+.env
+.env.*
+
+# Node dependencies
+node_modules/
+
+# IDE & OS cache files
+*.iml
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+/captures
+.externalNativeBuild/
+.cxx/

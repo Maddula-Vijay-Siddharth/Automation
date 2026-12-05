@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Automations</string>
+    <string name="accessibility_service_label">Automations Accessibility Service</string>
+    <string name="accessibility_service_description">Enables automation actions such as app opening detection, navigation gestures (Back, Home, Notifications), and simulated screen gestures configured in your automations.</string>
+    <string name="notification_listener_label">Automations Notification Listener</string>
+    <string name="notification_listener_description">Enables your phone to trigger automations when notifications arrive from selected applications.</string>
+</resources>
